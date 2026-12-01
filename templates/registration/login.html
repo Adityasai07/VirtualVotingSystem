@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<article class="narrow"><h1>Administrator sign in</h1><p>Use your staff username and password. Administrators are provisioned by an authorized operator.</p><form method="post">{% csrf_token %}{{ form.as_p }}<button>Sign in</button></form></article>{% endblock %}

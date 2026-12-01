@@ -1,0 +1,15 @@
+document.querySelector('[data-print]')?.addEventListener('click',()=>window.print());
+if(document.querySelector('[data-results]'))setTimeout(()=>location.reload(),10000);
+const form=document.querySelector('[data-camera-form]');
+if(form){
+ const video=form.querySelector('video'),preview=form.querySelector('.preview'),canvas=form.querySelector('canvas'),input=form.querySelector('[name=capture]'),upload=form.querySelector('[data-upload]'),status=form.querySelector('[data-status]'),start=form.querySelector('[data-start]'),capture=form.querySelector('[data-capture]'),retake=form.querySelector('[data-retake]'),confirm=form.querySelector('[data-confirm]');
+ let stream=null,objectURL=null;
+ const stop=()=>{stream?.getTracks().forEach(t=>t.stop());stream=null;video.srcObject=null;};
+ const clearURL=()=>{if(objectURL){URL.revokeObjectURL(objectURL);objectURL=null;}};
+ const showPreview=src=>{preview.src=src;preview.hidden=false;video.hidden=true;capture.hidden=true;retake.hidden=false;start.hidden=true;confirm.disabled=false;status.textContent='Review your photo. Retake it or choose Confirm & Proceed for server verification.';stop();};
+ const open=async()=>{stop();clearURL();confirm.disabled=true;input.value='';upload.value='';preview.hidden=true;capture.hidden=true;retake.hidden=true;status.textContent='Requesting camera permission…';try{if(!navigator.mediaDevices?.getUserMedia)throw Error('Webcam requires HTTPS or localhost and a supported browser.');stream=await navigator.mediaDevices.getUserMedia({video:{width:{ideal:640},height:{ideal:480},facingMode:'user'},audio:false});video.srcObject=stream;video.hidden=false;await video.play();start.hidden=true;capture.hidden=false;status.textContent='Keep one face in the guide, then capture.';}catch(error){stop();start.hidden=false;status.textContent='Camera unavailable: '+error.message+' Allow camera permission or upload a photograph.';}};
+ start.addEventListener('click',open);retake.addEventListener('click',open);
+ capture.addEventListener('click',()=>{if(!video.videoWidth)return;const scale=Math.min(1,1280/video.videoWidth);canvas.width=Math.round(video.videoWidth*scale);canvas.height=Math.round(video.videoHeight*scale);canvas.getContext('2d').drawImage(video,0,0,canvas.width,canvas.height);input.value=canvas.toDataURL('image/jpeg',0.92);upload.value='';showPreview(input.value);});
+ upload.addEventListener('change',()=>{confirm.disabled=true;input.value='';clearURL();const file=upload.files[0];if(!file)return;if(file.size>5*1024*1024||!['image/jpeg','image/png'].includes(file.type)){status.textContent='Choose a JPEG or PNG under 5 MB.';upload.value='';return;}objectURL=URL.createObjectURL(file);preview.onload=()=>showPreview(objectURL);preview.onerror=()=>{confirm.disabled=true;status.textContent='Unable to preview photo. Select another file.';};preview.src=objectURL;});
+ form.addEventListener('submit',event=>{if(!input.value&&!upload.files.length){event.preventDefault();status.textContent='Capture or select a photo first.';}else{confirm.disabled=true;status.textContent='Verifying face. Please wait…';}});window.addEventListener('pagehide',()=>{stop();clearURL();});
+}

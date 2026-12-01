@@ -1,0 +1,441 @@
+[
+  {
+    "path": "Virtual-Voting-System/.git/COMMIT_EDITMSG",
+    "bytes": 7,
+    "sha256": "c6f1676734b35a3c26274cdcdedc4a34ead3d0b815ab6d06afd4a58a55baf13c"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/config",
+    "bytes": 315,
+    "sha256": "63a8981bc2678caabcf95996629b96e5c6ba4af1174cb5521b700ab663862972"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/description",
+    "bytes": 73,
+    "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/HEAD",
+    "bytes": 21,
+    "sha256": "28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/applypatch-msg.sample",
+    "bytes": 478,
+    "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/commit-msg.sample",
+    "bytes": 896,
+    "sha256": "1f74d5e9292979b573ebd59741d46cb93ff391acdd083d340b94370753d92437"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/fsmonitor-watchman.sample",
+    "bytes": 4726,
+    "sha256": "e0549964e93897b519bd8e333c037e51fff0f88ba13e086a331592bf801fa1d0"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/post-update.sample",
+    "bytes": 189,
+    "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/pre-applypatch.sample",
+    "bytes": 424,
+    "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/pre-commit.sample",
+    "bytes": 1649,
+    "sha256": "57185b7b9f05239d7ab52db045f5b89eb31348d7b2177eab214f5eb872e1971b"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/pre-merge-commit.sample",
+    "bytes": 416,
+    "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/pre-push.sample",
+    "bytes": 1374,
+    "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/pre-rebase.sample",
+    "bytes": 4898,
+    "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/pre-receive.sample",
+    "bytes": 544,
+    "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/prepare-commit-msg.sample",
+    "bytes": 1492,
+    "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/push-to-checkout.sample",
+    "bytes": 2783,
+    "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/sendemail-validate.sample",
+    "bytes": 2308,
+    "sha256": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/hooks/update.sample",
+    "bytes": 3650,
+    "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/index",
+    "bytes": 2048,
+    "sha256": "d87bbad630c8a6bdba5f492cd384841d048aaa8b7bf10e55c66d377fed820e5f"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/info/exclude",
+    "bytes": 240,
+    "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/logs/HEAD",
+    "bytes": 451,
+    "sha256": "c1bf801368cf02064b0e8fa55808d3d7f5398ebd7ced906c4432b34beb40b39f"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/logs/refs/heads/main",
+    "bytes": 451,
+    "sha256": "c1bf801368cf02064b0e8fa55808d3d7f5398ebd7ced906c4432b34beb40b39f"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/logs/refs/remotes/origin/main",
+    "bytes": 441,
+    "sha256": "d81d6d2d8d6f8adf033fc93d49844c2f340274ebf15a9d7d949e44f82f4fe7ec"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/00/76ec1cec66ede777c5e8f065e99228254e148a",
+    "bytes": 187,
+    "sha256": "de50fc04107498d2da65890a83d6d4e0ded07bbf7952173517c44632901c0d12",
+    "git_object_header": "blob 242"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/09/5b8e60117fe1b7023d90339c1769affa2c1ce2",
+    "bytes": 62935701,
+    "sha256": "96361fa44205727e3d254ddb4c4cb29ef7e103ec2ae1c44fbf892da4eb480ee7",
+    "git_object_header": "blob 62920930"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/0c/7fd7607d3afacfd952e69d9cd10eb8d935f2ed",
+    "bytes": 935,
+    "sha256": "7891542365db38c480fd999db3a4bdd39e4ced9280432157f9f42f1f9af9c729",
+    "git_object_header": "blob 2478"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/0f/2d1765773564297dc2e043aa673efe70f51fa4",
+    "bytes": 155,
+    "sha256": "76fd5812255d186205b4d1051c50b06a3fe2e0ba6f6b52fab620c6fa252f4130",
+    "git_object_header": "commit 219"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/0f/fcc2a7a57d26175f57697ca8b5d1d9371ff6d1",
+    "bytes": 704,
+    "sha256": "fc6685c1a3368450f92208d4e7f67b7acdc7ef3458279a5b547311f9943ed11e",
+    "git_object_header": "blob 1709"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/16/a7e9cd460cf8530602e89829b3f5a6d30a2f09",
+    "bytes": 153,
+    "sha256": "09301757d844754abfb6ec0d14a2bfe6dfb8307fe7e1237fccf5492b03f7120b",
+    "git_object_header": "commit 219"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/1e/518a95b3cad2f944c2848e22db6bda62f83a81",
+    "bytes": 772,
+    "sha256": "49d1d6fef56b1a21bdd36b577420faff57687048fd30352888e9b5c5f750f31b",
+    "git_object_header": "blob 1865"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/23/2c93f02792d7b784e8d791686224efd385b1ea",
+    "bytes": 214,
+    "sha256": "60addfce952d2c26bd3d7e7745134878ba569a7f70054f4c468940a11f61426f",
+    "git_object_header": "tree 229"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/27/255ca5f7367f32004418f0e4aa1e95c4b89618",
+    "bytes": 86,
+    "sha256": "d9e0b6d9a5f47aceb6804a4afc3a705390aa9b5933a4080ab4a38e794b61da1c",
+    "git_object_header": "tree 73"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/2b/d2bb4ff3499af709b44ad6be3759f0fe570234",
+    "bytes": 125,
+    "sha256": "4f2f367e1d69d2efd07a23e6ba239cca3bc1a72260206ca3c57bff88a77a8cc1",
+    "git_object_header": "commit 171"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/31/376e7e90dc5b0f04f790a02d63210305ff9e49",
+    "bytes": 735,
+    "sha256": "ec50317e34d946e2db03535204a7e258e91737b5bf5dcf8d747ed1873f6a375c",
+    "git_object_header": "blob 1481"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/3c/5cde9ede460aa5ed7481c913451e433b24b626",
+    "bytes": 497,
+    "sha256": "e917e0adb5143d5ae56977cd6f66e47a83250ed2fd3757461b3cf109f47d462f",
+    "git_object_header": "tree 634"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/4f/bb06f511c57ee5ef6bf7d501be9551f68e7776",
+    "bytes": 321,
+    "sha256": "fc50389996f41940fd91d106b0c4d107e824d0bfffb32d34110840421631cdd9",
+    "git_object_header": "blob 478"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/61/b602dd51eb1cfb19f0e6f3cdf6163ff7ecf087",
+    "bytes": 734,
+    "sha256": "1db056714719733a859e15538f1427053fac0da9e812e8ae08624713888344fb",
+    "git_object_header": "blob 1478"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/6f/2b50f148747fce71c07aa70e525283b95c2e90",
+    "bytes": 981,
+    "sha256": "da1315a8c59b68cd86374a9d2be3d20fa0204c39d511ee13cbd64c5559ed55fa",
+    "git_object_header": "blob 2492"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/81/a85c74d1ed7272e6a417aa06156207b297225d",
+    "bytes": 1002,
+    "sha256": "df479f2435808059e60282dc66f1aaa518968bd400fa830f19c7a43f81bad0a1",
+    "git_object_header": "blob 2707"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/88/26c271560960dd29e0357ecdd114ccbd71b0bc",
+    "bytes": 338,
+    "sha256": "00e240bcb75f37fe9e76f8e38d29d82f43594fb6eab7966eced886d1c0507ac2",
+    "git_object_header": "blob 499"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/91/791ff1cfdd96aa3601fb37867ee44677f0f277",
+    "bytes": 578,
+    "sha256": "ee382bf5d0baf07538ca7f451e0b7335957aa4f6bf0ecd148fd55a7aa9a187eb",
+    "git_object_header": "blob 1153"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/95/34cc3af22b1098e449845e1c3298a317ac7092",
+    "bytes": 5666,
+    "sha256": "f65992dc1fd4951fc051651473ac38b1f8a81d3aa5c11c828f05602f816035ed",
+    "git_object_header": "blob 17915"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/95/35e402a54539e20508bd26c95507182a9e1309",
+    "bytes": 1340,
+    "sha256": "bd86dbfd1dd7cc7ca3af0d94e9ced13c7f36209ae5a685723fb247faf1d86161",
+    "git_object_header": "blob 4539"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/99/28e5fec9b4bf2fdaf865fc3c17e749cb97478f",
+    "bytes": 152,
+    "sha256": "5496cd2da4239a1eb4bd8c34a260a2d41ede1cc799279db774e8d4ccf091cab2",
+    "git_object_header": "tree 142"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/9a/b1ef557e1d00faa40f1cef5bee589249afbecc",
+    "bytes": 856,
+    "sha256": "183400053e2338ec6369f667c2a08d3a92a72ac879fff6b4950d17ba2b1bb25d",
+    "git_object_header": "blob 2237"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/9f/7bf9fc4574d6bd1d9a159264a5b5a869e494ab",
+    "bytes": 466,
+    "sha256": "d56d84586696ae02fab09eff9f71c3319ecbf4ea0c1cd33e98fe3ea2e14c1f56",
+    "git_object_header": "blob 907"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/a3/a011756ab42f21b010833bb04154f124820eed",
+    "bytes": 727,
+    "sha256": "401537410fa370c05c28409d28c2140aaa76cb6375bd3a1ea5ea145c55cb83d7",
+    "git_object_header": "blob 1636"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/ad/f12a3fe5fa56a52f8fe28ef89d26ad3c60fc0e",
+    "bytes": 152,
+    "sha256": "1e156189791c5d3da1bed3f0262fd82569125aa3f98e8b41ee4819a27c5c304f",
+    "git_object_header": "tree 142"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/b5/fe12127fac9960dc7bec15fcb8f115b89a2c75",
+    "bytes": 486,
+    "sha256": "ed324d650b4bfb30582f53cba70f14baeb07c86f669403679f4f54e85b2778e7",
+    "git_object_header": "blob 984"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/b8/678d0c523b87be07e656d83722a9c628cd7cd6",
+    "bytes": 184,
+    "sha256": "39476f93ac1985f642c035daa60a15bf8d6d8dff80a061670fb4e3cba45b5077",
+    "git_object_header": "tree 195"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/b8/cc19e6efa71827dc7cc09055c3f1c34e3563ab",
+    "bytes": 5667,
+    "sha256": "ce966113a8c46d9b938c762783a05666f08d04c0a6fb40374b640631ef8f1996",
+    "git_object_header": "blob 17921"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/ba/1dcfd72f1d23d61f3ffc3309eb011157b751da",
+    "bytes": 916,
+    "sha256": "024cd4e6db7b6ffbf4b842a3ecfbff18791a2d3c529bcce3d8a7828c3fe66001",
+    "git_object_header": "blob 2278"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/e4/19e3f1254215a20f49b6bf1174aee50042cc24",
+    "bytes": 986,
+    "sha256": "ecaa1ccd4f8e4ee7b3ea3e02a5d905e12369e08419bb25066d4a44f27352a737",
+    "git_object_header": "blob 2398"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/e8/204859b79296e6599672031a19e0fdc9db7dbd",
+    "bytes": 2586,
+    "sha256": "7b4dd3054d787771f8a262dcacea285d85207ff240198a2d4717091e12e047c4",
+    "git_object_header": "blob 9428"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/ee/cf2d4ed8608be59969a85e3f7010409dcdae09",
+    "bytes": 1176,
+    "sha256": "18a83d4b83a05659dfdc74521de8320c4da31c91c209fcfcdf571796dfc84aa4",
+    "git_object_header": "blob 3835"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/f2/1896c98af35bb2af465ccc028e52ad265f24c1",
+    "bytes": 858,
+    "sha256": "1c7204bb171072910649178aa47a7bb5f1b6e4dc436e72161b7efad87a62bdbe",
+    "git_object_header": "blob 2157"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/objects/fd/7b9021b9487ea58c2471a3f71436add9736510",
+    "bytes": 630,
+    "sha256": "3475e01012efa7a10925688bf93ba462201a851a489004c937a0aa543df39f18",
+    "git_object_header": "blob 2042"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/refs/heads/main",
+    "bytes": 41,
+    "sha256": "a46b3f6b11697007256a4164bd7601bce025bc8da341f61ff04506224485109c"
+  },
+  {
+    "path": "Virtual-Voting-System/.git/refs/remotes/origin/main",
+    "bytes": 41,
+    "sha256": "a46b3f6b11697007256a4164bd7601bce025bc8da341f61ff04506224485109c"
+  },
+  {
+    "path": "Virtual-Voting-System/app.py",
+    "bytes": 18376,
+    "sha256": "79a0f256f5e3878ca887d1ed3d59e948fda87c3dfc8e189fe906e54d629a577a"
+  },
+  {
+    "path": "Virtual-Voting-System/display.php",
+    "bytes": 1532,
+    "sha256": "07aff7ca3703920b2d10ccd178d9d41cb717ee4e0bfcce404de0d473ffc1f9cb"
+  },
+  {
+    "path": "Virtual-Voting-System/static/facebook.svg",
+    "bytes": 499,
+    "sha256": "34936055b3ee15bf1563bc40a6a266a1ea9f1f600d07eea797f7bc508b5175c3"
+  },
+  {
+    "path": "Virtual-Voting-System/static/google.svg",
+    "bytes": 478,
+    "sha256": "89edc93f906732e4a96611c0845d7890dff411148577ab1ff0d79181b316f5d3"
+  },
+  {
+    "path": "Virtual-Voting-System/static/instagram1.svg",
+    "bytes": 1153,
+    "sha256": "929b1882643e8f4d8b871ef2f5f8c0b14c61665128f01236037b75195b194113"
+  },
+  {
+    "path": "Virtual-Voting-System/static/Signup.css",
+    "bytes": 4784,
+    "sha256": "c78809dc6c98370da624d2348a0013a8331e9906329200740a4c0c4f39b44041"
+  },
+  {
+    "path": "Virtual-Voting-System/static/Signup.js",
+    "bytes": 2106,
+    "sha256": "884f70d2baae15da03e63cfd474400f6028df6414578e4a2f058ed64e6abeaf5"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/already_voted.html",
+    "bytes": 1022,
+    "sha256": "17238e4ef8a0b448f89017a46888c849902a220a7ad357ea9f27b14ba90c4230"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/delete_election.html",
+    "bytes": 1935,
+    "sha256": "dbdcc771ab740cf85ae021dbf9f645e0da92959f9e4216f5cbe9e673f2ff6362"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/election.html",
+    "bytes": 2231,
+    "sha256": "76c4ae0826470857c6fed71b86b8083d58ed32d7fa91c93480e3faadf9b549bf"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/election_options.html",
+    "bytes": 2370,
+    "sha256": "25e3d231753c17c7b668966e7239731c893d6b9fe1a151ada247fd48daf3855e"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/face_check.html",
+    "bytes": 2312,
+    "sha256": "f967495c53755d25bc7270c826aad01149c6a2b35452fe2b10321404ac8f5387"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/index.html",
+    "bytes": 2564,
+    "sha256": "df4dd766de8c631a7a9aa8c0d1f92ce3586934dd1960a7e790252fc6bfbc91e7"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/party_details.html",
+    "bytes": 2555,
+    "sha256": "8a7e29d348cb8c645bbb491069ade54a55acce324b1585dfec71a3969614007f"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/Signup.html",
+    "bytes": 3906,
+    "sha256": "6c771a29f6b2efbfcb21c437aabbc007a978c6ef08518b3b3b5328c4996b6381"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/start.html",
+    "bytes": 1710,
+    "sha256": "e2a4bef169a2d74d8a235cb841c758f2fb61d1e3c02821065579bd88265aa203"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/t3.html",
+    "bytes": 254,
+    "sha256": "86beac0b5bb885a2e52d2fb0ecfaaade83d7f0553a1b69d6d9ca52470ee48ce8"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/test1.html",
+    "bytes": 9694,
+    "sha256": "6fc6be29293c7fc085d103627b40036bbede9598f7c4940e709a564cbc6b5693"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/view_election.html",
+    "bytes": 1787,
+    "sha256": "abb8a525d8a33acff01c02870e67a61e75a91b95551aa7be6eb6053c7f2bccc1"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/vote.html",
+    "bytes": 2803,
+    "sha256": "5c3c445a782f55294bb5442a302a71d7d6256a38ac43d8ef6fcbb572453f8e3a"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/voter_created.html",
+    "bytes": 944,
+    "sha256": "017ff984ca3e6b8493a674f30cc57180763ed5d720bb0f2ef4623d632d5f9849"
+  },
+  {
+    "path": "Virtual-Voting-System/templates/voter_login.html",
+    "bytes": 2485,
+    "sha256": "1fe36f85afc59ea62f85065bd78818ace4be6dc3125f1c95f36794cfafdc684e"
+  }
+]

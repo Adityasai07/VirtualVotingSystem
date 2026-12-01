@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Party and candidate details</h1><h2>{{ election.title }}</h2><form method="post" enctype="multipart/form-data">{% csrf_token %}{{ formset.management_form }}{{ formset.non_form_errors }}{% for form in formset %}<article>{{ form.as_p }}</article>{% endfor %}<button>Save candidates</button></form>{% endblock %}
